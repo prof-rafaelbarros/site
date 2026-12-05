@@ -131,6 +131,14 @@ window.PUBLICACOES = [
     abs: "O equilíbrio entre a geração e a demanda é um dos requisitos mais críticos para a operação de Sistemas Elétricos de Potência (SEP). Este trabalho analisa a resposta dinâmica e estacionária do controle secundário de frequência em um sistema interconectado composto por quatro unidades geradoras com diferentes tecnologias (hidráulica e térmica). Por meio de simulações em ambiente MATLAB/Simulink, avaliou-se o comportamento do sistema frente a um degrau de carga de 30 MW sob quatro cenários distintos: participação igualitária, priorização da geração hidráulica, priorização das unidades térmicas de três estágios e um cenário de contingência com a perda da unidade de menor estatismo. Os resultados evidenciam que a atuação do CAG reduziu o nadir de frequência em 48,7% em relação ao controle primário isolado e que a estabilidade depende diretamente do compromisso entre a sensibilidade das máquinas e a velocidade de suas respostas dinâmicas: a participação igualitária apresentou o menor nadir (-0,01571 Hz) e a contingência, o maior (-0,01786 Hz)."
   },
   {
+    type: "conf", year: 2026, loc: "Aracaju, Brasil",
+    title: "Avaliação Probabilística da Reserva de Operação pelo Método PJM",
+    url: "https://www.confea.org.br/midias/uploads-imce/CONTECC2026/Elet/AVALIA%C3%87%C3%83O_PROBABIL%C3%8DSTICA_DA_RESERVA_DE_OPERA%C3%87%C3%83O_PELO_M%C3%89TODO_PJM.pdf",
+    meta: [["event", "12º Congresso Técnico Científico da Engenharia e da Agronomia (CONTECC 2026)", "https://www.confea.org.br/eventos/contecc/contecc-2026"]],
+    al: "pt",
+    abs: "Este trabalho aplica o método PJM ao dimensionamento probabilístico da reserva de operação e entrega, como contribuição técnica, um simulador em Python com dashboard interativo que representa a disponibilidade de unidades geradoras no horizonte de curto prazo foi desenvolvido. A probabilidade de falha de cada unidade é obtida pela Taxa de Substituição de Interrupções (Outage Replacement Rate – ORR), a partir da taxa de falha e do tempo de reposição. As probabilidades individuais são então combinadas por convolução para formar a Tabela de Probabilidade de Capacidade Fora de Serviço (Capacity Outage Probability Table – COPT). A metodologia foi aplicada a um sistema ilustrativo de três unidades, 450 MW de capacidade, 380 MW de demanda e horizonte de quatro horas: para a reserva de 70 MW, obteve-se risco de despacho de 16,473%. A inserção de um sistema de armazenamento em baterias de 150 MW elevou a reserva a 220 MW e reduziu o risco para 1,5514%, queda de 90,6%. Os resultados mostram que a avaliação probabilística relaciona explicitamente reserva, tempo de reposição e risco, e que a ferramenta permite comparar alternativas de reserva sob critério quantitativo."
+  },
+  {
     type: "conf", year: 2026, loc: "Bruxelas, Bélgica",
     title: "Voltage Regulation Using Batteries in Electrical Distribution Systems",
     url: "https://doi.org/10.1049/icp.2026.3142",
