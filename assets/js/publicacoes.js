@@ -65,7 +65,8 @@
     ["(EMD)", "EMD"],
     ["ICHVE", "ICHVE"],
     ["CLAGTEE", "CLAGTEE"],
-    ["ALTAE", "ALTAE"]
+    ["ALTAE", "ALTAE"],
+    ["CONTECC", "CONTECC"]
   ];
 
   function cover(p) {

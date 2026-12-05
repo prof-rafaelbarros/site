@@ -123,6 +123,14 @@ window.PUBLICACOES = [
 
   // ---------------- Anais de congressos ----------------
   {
+    type: "conf", year: 2026, loc: "Aracaju, Brasil",
+    title: "Controle Secundário de Frequência em Sistemas Elétricos Multimáquinas: Impactos da Alocação de Reservas e Contingências",
+    url: "https://www.confea.org.br/midias/uploads-imce/CONTECC2026/Elet/CONTROLE_SECUND%C3%81RIO_DE_FREQU%C3%8ANCIA_EM_SISTEMAS_EL%C3%89TRICOS_MULTIM%C3%81QUINAS__IMPACTOS_DA_ALOCA%C3%87%C3%83O_DE_RESERVAS_E_CONTING%C3%8ANCIAS.pdf",
+    meta: [["event", "12º Congresso Técnico Científico da Engenharia e da Agronomia (CONTECC 2026)", "https://www.confea.org.br/eventos/contecc/contecc-2026"]],
+    al: "pt",
+    abs: "O equilíbrio entre a geração e a demanda é um dos requisitos mais críticos para a operação de Sistemas Elétricos de Potência (SEP). Este trabalho analisa a resposta dinâmica e estacionária do controle secundário de frequência em um sistema interconectado composto por quatro unidades geradoras com diferentes tecnologias (hidráulica e térmica). Por meio de simulações em ambiente MATLAB/Simulink, avaliou-se o comportamento do sistema frente a um degrau de carga de 30 MW sob quatro cenários distintos: participação igualitária, priorização da geração hidráulica, priorização das unidades térmicas de três estágios e um cenário de contingência com a perda da unidade de menor estatismo. Os resultados evidenciam que a atuação do CAG reduziu o nadir de frequência em 48,7% em relação ao controle primário isolado e que a estabilidade depende diretamente do compromisso entre a sensibilidade das máquinas e a velocidade de suas respostas dinâmicas: a participação igualitária apresentou o menor nadir (-0,01571 Hz) e a contingência, o maior (-0,01786 Hz)."
+  },
+  {
     type: "conf", year: 2026, loc: "Bruxelas, Bélgica",
     title: "Voltage Regulation Using Batteries in Electrical Distribution Systems",
     url: "https://doi.org/10.1049/icp.2026.3142",
